@@ -1,0 +1,28 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build outputs
+dist/
+client/dist/
+server/dist/
+WhatsApp_Automation_App.exe
+
+# WhatsApp session data (CRITICAL: Do not upload your login!)
+.wwebjs_auth/
+.wwebjs_cache/
+
+# User data and logs
+data/
+server.log
+*.log
+
+# Environment variables
+.env
+server/data/.env
+
+# OS specific files
+.DS_Store
+Thumbs.db
